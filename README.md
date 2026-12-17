@@ -21,6 +21,7 @@ This repository provides the official implementation of **SimWAM** for the paper
 
 ## 📣 News
 
+- `2026.12.16`: 🎉 Our paper has been accepted to **ICLR 2027**!
 - `2026.08.19`: Released the SimWAM code and weight on the PhysicalAI-AV dataset.
 - `2026.08.07`: Released the SimWAM [paper](https://arxiv.org/abs/2608.07468), code and [weight](https://huggingface.co/H-EmbodVis/SimWAM).
 
